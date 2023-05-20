@@ -1,1 +1,1 @@
-Welcome to the 90sWebsite wiki! This is the wiki for the website that I made with html. I tried to make it look like it was from the 90s.
+Welcome to the 90sWebsite wiki! The wiki for my HTML website can be found here. I attempted to make it seem as though it was from the 90s.
